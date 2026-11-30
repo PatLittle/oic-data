@@ -2,7 +2,7 @@
 
 <!-- STATUS:START -->
 **Latest OIC date:** 2026-11-25
-**Last checked:** 2026-11-29 16:54 UTC
+**Last checked:** 2026-11-30 21:19 UTC
 <!-- STATUS:END -->
 
 Orders in Council are a key part of Canada’s legal text. They’re a type of delegated legislation, adding additional detail or exercising a specific power from statute or prerogative.
@@ -30,15 +30,15 @@ The database’s disclaimer _extra applies_ to this dataset:
 | Date | PC Number | Department | Act | Subject |
 | --- | --- | --- | --- | --- |
 | 2026-11-25 | 2026-1162 | PPC | Building Canada Act | Order Amending Schedule 1 to the Building Canada Act |
-| 2026-11-23 | 2026-1111 | PMO | Other Than Statutory Authority | Salary Order (Public Office Holders) |
-| 2026-11-23 | 2026-1110 | HC, PHAC | Quarantine Act | Minimizing the Risk of Exposure to Ebola Disease in Canada Order, 2026, No. 4 |
-| 2026-11-23 | 2026-1109 | GAC | Other Than Statutory Authority | Agreement between the Government of Canada and the Government of the State of Qatar for the Promotion and Protection of Investments **Signature** |
-| 2026-11-23 | 2026-1108 | ESDC, CEIC | Employment Insurance Act | Regulations Amending the Employment Insurance (Fishing) Regulations |
-| 2026-11-23 | 2026-1107 | ESDC, CEIC | Employment Insurance Act | Regulations Amending the Employment Insurance Regulations |
-| 2026-11-23 | 2026-1106 | ESDC | Fall Economic Statement Implementation Act, 2023 | Order Fixing December 13, 2026 as the Day on Which Division 12 of Part 5 of the Fall Economic Statement Implementation Act, 2023 Comes into Force |
-| 2026-11-20 | 2026-1104 | INFC | Build Canada Homes Act | Order Designating Build Canada Homes as an entity whose operations and activities are eligible to be funded from the Consolidated Revenue Fund |
-| 2026-11-20 | 2026-1103 | INFC | Build Canada Homes Act | Order fixing the day on which this order is made as the day on which section 41 of that Act comes into force |
-| 2026-11-20 | 2026-1102 | JUS | Nunavut Act | Order Appointing the Hon. Christian Lyons, to be deputy judge of the Nunavut Court of Justice |
+| 2026-11-25 | 2026-1161 | JUS | Other Than Statutory Authority | Appointment of the Chief Justice of New Brunswick |
+| 2026-11-25 | 2026-1160 | JUS | Other Than Statutory Authority | Appointment of a Judge of the Court of King’s Bench of Manitoba |
+| 2026-11-25 | 2026-1159 | JUS | Other Than Statutory Authority | Appointment of a Judge of the Superior Court of Justice of Ontario, and a Judge ex officio of the Court of Appeal for Ontario |
+| 2026-11-25 | 2026-1158 | JUS | Other Than Statutory Authority | Appointment of a Judge of the Superior Court of Justice of Ontario, and a Judge ex officio of the Court of Appeal for Ontario |
+| 2026-11-25 | 2026-1157 | JUS | Other Than Statutory Authority | Appointment of a Judge of the Federal Court, and a Judge ex officio of the Federal Court of Appeal. |
+| 2026-11-25 | 2026-1156 | ESDC | Department of Employment and Social Development Act | Appointment of a part-time member of the Employment Insurance Board of Appeal |
+| 2026-11-25 | 2026-1155 | PS | Corrections and Conditional Release Act | Reappointment of a part-time member of the Atlantic Regional Division of the Parole Board of Canada |
+| 2026-11-25 | 2026-1154 | INFC | Financial Administration Act | Reappointment of the interim Chief Executive Officer of the Windsor-Detroit Bridge Authority |
+| 2026-11-25 | 2026-1153 | PCH | Canadian Race Relations Foundation Act | Appointment of the Chairperson of the Board of Directors of the Canadian Race Relations Foundation |
 <!-- RECENT_ORDERS:END -->
 
 ## Charts
@@ -57,7 +57,7 @@ xychart-beta
     title "Orders in Council by Year"
     x-axis ["90", "91", "92", "93", "94", "95", "96", "97", "98", "99", "00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26"]
     y-axis "Orders" 0 --> 2873
-    line [2873, 2595, 2748, 2223, 2175, 2258, 2086, 2058, 2360, 2287, 1832, 2426, 2240, 2158, 1602, 2341, 1671, 2023, 1958, 2071, 1632, 1726, 1764, 1506, 1496, 1304, 1207, 1743, 1607, 1419, 1124, 1065, 1386, 1276, 1400, 1017, 991]
+    line [2873, 2595, 2748, 2223, 2175, 2258, 2086, 2058, 2360, 2287, 1832, 2426, 2240, 2158, 1602, 2341, 1671, 2023, 1958, 2071, 1632, 1726, 1764, 1506, 1496, 1304, 1207, 1743, 1607, 1419, 1124, 1065, 1386, 1276, 1400, 1017, 1020]
 ```
 <!-- ORDERS_BY_YEAR:END -->
 
@@ -66,20 +66,20 @@ xychart-beta
 Mermaid XY charts support multiple line series, so this chart shows one monthly series per act in a GitHub-renderable format.
 
 <!-- MONTHLY_ACT_CHART:START -->
-Series order: 1. Other Than Statutory Authority; 2. Financial Administration Act; 3. Department of Employment and Social Development Act; 4. Public Service Employment Act; 5. Immigration and Refugee Protection Act; 6. Canada Marine Act; 7. Other
+Series order: 1. Other Than Statutory Authority; 2. Department of Employment and Social Development Act; 3. Financial Administration Act; 4. Public Service Employment Act; 5. Immigration and Refugee Protection Act; 6. Canada Marine Act; 7. Other
 
 ```mermaid
 xychart-beta
     title "Monthly Order Counts by Act (Latest 12 Months)"
     x-axis ["2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
     y-axis "Orders" 0 --> 89
-    line [24, 5, 6, 31, 29, 10, 36, 18, 17, 20, 24, 11]
-    line [22, 17, 6, 13, 2, 4, 6, 0, 0, 6, 9, 2]
-    line [35, 7, 9, 1, 11, 16, 3, 0, 1, 0, 0, 1]
-    line [9, 1, 2, 10, 0, 8, 4, 9, 6, 2, 0, 0]
+    line [24, 5, 6, 31, 29, 10, 36, 18, 17, 20, 24, 16]
+    line [35, 7, 9, 1, 11, 16, 3, 0, 1, 0, 0, 7]
+    line [22, 17, 6, 13, 2, 4, 6, 0, 0, 6, 9, 3]
+    line [9, 1, 2, 10, 0, 8, 4, 9, 6, 2, 0, 1]
     line [0, 3, 10, 6, 6, 2, 4, 0, 0, 0, 18, 0]
-    line [1, 0, 3, 3, 0, 3, 12, 0, 0, 8, 4, 0]
-    line [48, 29, 72, 53, 49, 51, 81, 11, 26, 58, 89, 27]
+    line [1, 0, 3, 3, 0, 3, 12, 0, 0, 8, 4, 1]
+    line [48, 29, 72, 53, 49, 51, 81, 11, 26, 58, 89, 42]
 ```
 <!-- MONTHLY_ACT_CHART:END -->
 

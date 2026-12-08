@@ -1,5 +1,5 @@
 {
-  "html": "<tr><td><a title=\"Link to attachment for 2026-1182\" href=\"attachment.php?attach=49393&amp;lang=en&amp;pc-number=2026-1182\">2026-1182</a><br></td><td>2026-11-27</td><td></td><td></td><td class=\"\"></td><td>TBS</td><td>Financial Administration Act</td><td>Appointment of the Auditor General of Canada and its wholly-owned subsidiaries of the Public Sector Pension Investment Board</td><td>Order appointing Deloitte Touche Tohmatsu of Sydney, Australia and its wholly-owned subsidiaries of the Public Sector Pension Investment Board, as the auditor of Coolibah Water Group Pty Ltd, FCFA Management Pty Ltd and PSP Aztec Pty Ltd for the fiscal year ending on June 30, 2026.</td><td aria-label=\"not applicable\">N/A</td></tr>",
+  "html": "<tr><td><a title=\"Link to attachment for 2026-1182\" href=\"attachment.php?attach=49393&amp;lang=en&amp;pc-number=2026-1182\">2026-1182</a><br></td><td>2026-11-27</td><td class=\"\"></td><td class=\"\"></td><td class=\"\"></td><td>TBS</td><td>Financial Administration Act</td><td>Appointment of the Auditor General of Canada and its wholly-owned subsidiaries of the Public Sector Pension Investment Board</td><td>Order appointing Deloitte Touche Tohmatsu of Sydney, Australia and its wholly-owned subsidiaries of the Public Sector Pension Investment Board, as the auditor of Coolibah Water Group Pty Ltd, FCFA Management Pty Ltd and PSP Aztec Pty Ltd for the fiscal year ending on June 30, 2026.</td><td aria-label=\"not applicable\">N/A</td></tr>",
   "pcNumber": "2026-1182",
   "date": "2026-11-27",
   "chapter": "",
@@ -13,5 +13,5 @@
   "attachments": [
     "49393"
   ],
-  "htmlHash": "0f31325aa5c399ec4ab1690bcb466ed5"
+  "htmlHash": "415d455d79ef06606d8857b31f0059d3"
 }

@@ -1,8 +1,8 @@
 # Canadian federal Order in Council data
 
 <!-- STATUS:START -->
-**Latest OIC date:** 2026-11-27
-**Last checked:** 2026-12-06 17:01 UTC
+**Latest OIC date:** 2026-12-02
+**Last checked:** 2026-12-08 20:20 UTC
 <!-- STATUS:END -->
 
 Orders in Council are a key part of Canada’s legal text. They’re a type of delegated legislation, adding additional detail or exercising a specific power from statute or prerogative.
@@ -29,16 +29,16 @@ The database’s disclaimer _extra applies_ to this dataset:
 <!-- RECENT_ORDERS:START -->
 | Date | PC Number | Department | Act | Subject |
 | --- | --- | --- | --- | --- |
-| 2026-11-27 | 2026-1182 | TBS | Financial Administration Act | Appointment of the Auditor General of Canada and its wholly-owned subsidiaries of the Public Sector Pension Investment Board |
-| 2026-11-27 | 2026-1181 | GAC | Other Than Statutory Authority | Agreement between the Government of Canada and the European Space Agency on the Protection of Classified Information **Ratification** |
-| 2026-11-27 | 2026-1180 | GAC | Other Than Statutory Authority | Order Authorizing to Accept the Amendments to Annex III of the Rotterdam Convention on the Prior Informed Consent Procedure for Certain Hazardous Chemicals and Pesticides in International Trade |
-| 2026-11-27 | 2026-1179 | GAC | Other Than Statutory Authority | Agreement Between the Government of Canada and the Government of the Federative Republic of Brazil on the Protection of Classified Information **Signature** |
-| 2026-11-27 | 2026-1178 | ESDC | Budget Implementation Act, 2023, No. 1 | Order Fixing December 31, 2026 as the Day on Which Certain Provisions of the Budget Implementation Act, 2023, No. 1 Come into Force |
-| 2026-11-27 | 2026-1177 | CRA | Financial Administration Act Income Tax Act | Malek Batal Remission Order |
-| 2026-11-27 | 2026-1176 | HC | Controlled Drugs and Substances Act | Order Amending Schedule IV to the Controlled Drugs and Substances Act (Zuranolone) |
-| 2026-11-27 | 2026-1175 | HC | Controlled Drugs and Substances Act | Regulations Amending the Controlled Substances Regulations (Zuranolone) |
-| 2026-11-27 | 2026-1174 | GAC | Foreign Interference and Security of Information Act | Order Amending Schedule 1 of the Foreign Interference and Security of Information Act |
-| 2026-11-27 | 2026-1173 | FIN | Canadian Payments Act | Regulations Amending the Canadian Payments Association Election of Directors Regulations |
+| 2026-12-02 | 2026-1206 | JUS | Other Than Statutory Authority | Appointment of a Judge of the Superior Court of Justice of Ontario, and a Judge ex officio of the Court of Appeal for Ontario |
+| 2026-12-02 | 2026-1205 | JUS | Other Than Statutory Authority | Appointment of a Judge of the Superior Court of Justice of Ontario, and a Judge ex officio of the Court of Appeal for Ontario |
+| 2026-12-02 | 2026-1204 | DFO | Freshwater Fish Marketing Act | Reappointment of the Chairperson of the Board of Directors of the Freshwater Fish Marketing Corporation |
+| 2026-12-02 | 2026-1203 | PCH | Museums Act | Appointment of a trustee of the Board of Trustees of the Canadian Museum of Nature |
+| 2026-12-02 | 2026-1202 | PCH | Museums Act | Appointment of a trustee of the Board of Trustees of the Canadian Museum of Nature |
+| 2026-12-02 | 2026-1201 | PCH | Museums Act | Appointment of a trustee of the Board of Trustees of the Canadian Museum of Nature |
+| 2026-12-02 | 2026-1200 | PCH | Canada Council for the Arts Act | Appointment of a member of the Canada Council for the Arts |
+| 2026-12-02 | 2026-1199 | TC | Transportation Appeal Tribunal of Canada Act | Reappointment of a part-time member of the Transportation Appeal Tribunal of Canada |
+| 2026-12-02 | 2026-1198 | TC | Canada Marine Act | Appointment of a director of the Hamilton-Oshawa Port Authority |
+| 2026-12-02 | 2026-1197 | TC | Pilotage Act | Reappointment of a member of the Atlantic Pilotage Authority |
 <!-- RECENT_ORDERS:END -->
 
 ## Charts
@@ -57,7 +57,7 @@ xychart-beta
     title "Orders in Council by Year"
     x-axis ["90", "91", "92", "93", "94", "95", "96", "97", "98", "99", "00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26"]
     y-axis "Orders" 0 --> 2873
-    line [2873, 2595, 2748, 2223, 2175, 2258, 2086, 2058, 2360, 2287, 1832, 2426, 2240, 2158, 1602, 2341, 1671, 2023, 1958, 2071, 1632, 1726, 1764, 1506, 1496, 1304, 1207, 1743, 1607, 1419, 1124, 1065, 1386, 1276, 1400, 1017, 1040]
+    line [2873, 2595, 2748, 2223, 2175, 2258, 2086, 2058, 2360, 2287, 1832, 2426, 2240, 2158, 1602, 2341, 1671, 2023, 1958, 2071, 1632, 1726, 1764, 1506, 1496, 1304, 1207, 1743, 1607, 1419, 1124, 1065, 1386, 1276, 1400, 1017, 1062]
 ```
 <!-- ORDERS_BY_YEAR:END -->
 
@@ -66,20 +66,20 @@ xychart-beta
 Mermaid XY charts support multiple line series, so this chart shows one monthly series per act in a GitHub-renderable format.
 
 <!-- MONTHLY_ACT_CHART:START -->
-Series order: 1. Other Than Statutory Authority; 2. Department of Employment and Social Development Act; 3. Financial Administration Act; 4. Public Service Employment Act; 5. Immigration and Refugee Protection Act; 6. Canada Marine Act; 7. Other
+Series order: 1. Other Than Statutory Authority; 2. Financial Administration Act; 3. Department of Employment and Social Development Act; 4. Immigration and Refugee Protection Act; 5. Public Service Employment Act; 6. Canada Marine Act; 7. Other
 
 ```mermaid
 xychart-beta
     title "Monthly Order Counts by Act (Latest 12 Months)"
-    x-axis ["2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
+    x-axis ["2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
     y-axis "Orders" 0 --> 89
-    line [24, 5, 6, 31, 29, 10, 36, 18, 17, 20, 24, 20]
-    line [35, 7, 9, 1, 11, 16, 3, 0, 1, 0, 0, 7]
-    line [22, 17, 6, 13, 2, 4, 6, 0, 0, 6, 9, 4]
-    line [9, 1, 2, 10, 0, 8, 4, 9, 6, 2, 0, 1]
-    line [0, 3, 10, 6, 6, 2, 4, 0, 0, 0, 18, 0]
-    line [1, 0, 3, 3, 0, 3, 12, 0, 0, 8, 4, 1]
-    line [48, 29, 72, 53, 49, 51, 81, 11, 26, 58, 89, 57]
+    line [5, 6, 31, 29, 10, 36, 18, 17, 20, 24, 20, 8]
+    line [17, 6, 13, 2, 4, 6, 0, 0, 6, 9, 4, 0]
+    line [7, 9, 1, 11, 16, 3, 0, 1, 0, 0, 7, 3]
+    line [3, 10, 6, 6, 2, 4, 0, 0, 0, 18, 0, 1]
+    line [1, 2, 10, 0, 8, 4, 9, 6, 2, 0, 1, 0]
+    line [0, 3, 3, 0, 3, 12, 0, 0, 8, 4, 1, 1]
+    line [29, 72, 53, 49, 51, 81, 11, 26, 58, 89, 57, 9]
 ```
 <!-- MONTHLY_ACT_CHART:END -->
 

@@ -1,8 +1,8 @@
 # Canadian federal Order in Council data
 
 <!-- STATUS:START -->
-**Latest OIC date:** 2026-12-07
-**Last checked:** 2026-12-11 01:28 UTC
+**Latest OIC date:** 2026-12-08
+**Last checked:** 2026-12-12 01:27 UTC
 <!-- STATUS:END -->
 
 Orders in Council are a key part of Canada’s legal text. They’re a type of delegated legislation, adding additional detail or exercising a specific power from statute or prerogative.
@@ -29,6 +29,7 @@ The database’s disclaimer _extra applies_ to this dataset:
 <!-- RECENT_ORDERS:START -->
 | Date | PC Number | Department | Act | Subject |
 | --- | --- | --- | --- | --- |
+| 2026-12-08 | 2026-1227 | GAC | Special Economic Measures Act | Regulations Amending the Special Economic Measures (Iran) Regulations |
 | 2026-12-07 | 2026-1226 | PMO | Other Than Statutory Authority | Salary Order (Heads of Agencies) |
 | 2026-12-07 | 2026-1225 | PMO | Other Than Statutory Authority | Order fixing the acting pay (Various Governor in Council positions) |
 | 2026-12-07 | 2026-1224 | FA | Other Than Statutory Authority | Appointment of the Ambassador Extraordinary and Plenipotentiary of Canada to the Grand Duchy of Luxembourg |
@@ -38,7 +39,6 @@ The database’s disclaimer _extra applies_ to this dataset:
 | 2026-12-07 | 2026-1220 | FIN | Customs Tariff | Order Amending the Surtax on Imports of Certain Steel Goods Remission Order, 2025 |
 | 2026-12-07 | 2026-1219 | DND | Financial Administration Act | Debts Arising from Unauthorized Payments Made to Canadian Rangers for the Use of Their Personal Vehicles and Equipment Remission Order |
 | 2026-12-07 | 2026-1218 | ECCC | Species at Risk Act | Order Amending Schedule 1 to the Species at Risk Act (Purple Wartyback and Three Other Wildlife Species) |
-| 2026-12-07 | 2026-1217 | DFO | Fisheries Act | Regulations Amending the Ontario Fishery Regulations, 2007 |
 <!-- RECENT_ORDERS:END -->
 
 ## Charts
@@ -57,7 +57,7 @@ xychart-beta
     title "Orders in Council by Year"
     x-axis ["90", "91", "92", "93", "94", "95", "96", "97", "98", "99", "00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26"]
     y-axis "Orders" 0 --> 2873
-    line [2873, 2595, 2748, 2223, 2175, 2258, 2086, 2058, 2360, 2287, 1832, 2426, 2240, 2158, 1602, 2341, 1671, 2023, 1958, 2071, 1632, 1726, 1764, 1506, 1496, 1304, 1207, 1743, 1607, 1419, 1124, 1065, 1386, 1276, 1400, 1017, 1073]
+    line [2873, 2595, 2748, 2223, 2175, 2258, 2086, 2058, 2360, 2287, 1832, 2426, 2240, 2158, 1602, 2341, 1671, 2023, 1958, 2071, 1632, 1726, 1764, 1506, 1496, 1304, 1207, 1743, 1607, 1419, 1124, 1065, 1386, 1276, 1400, 1017, 1074]
 ```
 <!-- ORDERS_BY_YEAR:END -->
 
@@ -79,7 +79,7 @@ xychart-beta
     line [3, 10, 6, 6, 2, 4, 0, 0, 0, 18, 0, 1]
     line [1, 2, 10, 0, 8, 4, 9, 6, 2, 0, 1, 0]
     line [0, 3, 3, 0, 3, 12, 0, 0, 8, 4, 1, 1]
-    line [29, 72, 53, 49, 51, 81, 11, 26, 58, 89, 57, 15]
+    line [29, 72, 53, 49, 51, 81, 11, 26, 58, 89, 57, 16]
 ```
 <!-- MONTHLY_ACT_CHART:END -->
 

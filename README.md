@@ -1,8 +1,8 @@
 # Canadian federal Order in Council data
 
 <!-- STATUS:START -->
-**Latest OIC date:** 2026-12-09
-**Last checked:** 2026-12-15 04:59 UTC
+**Latest OIC date:** 2026-12-10
+**Last checked:** 2026-12-16 03:41 UTC
 <!-- STATUS:END -->
 
 Orders in Council are a key part of Canada’s legal text. They’re a type of delegated legislation, adding additional detail or exercising a specific power from statute or prerogative.
@@ -29,6 +29,7 @@ The database’s disclaimer _extra applies_ to this dataset:
 <!-- RECENT_ORDERS:START -->
 | Date | PC Number | Department | Act | Subject |
 | --- | --- | --- | --- | --- |
+| 2026-12-10 | 2026-1246 | GAC | Other Than Statutory Authority | Agreement between the Government of Canada and the Government of the Republic of India on the Protection of Classified Information ** Agreement ** |
 | 2026-12-09 | 2026-1245 | FA | Other Than Statutory Authority | Appointment of the High Commissioner for Canada in the Federal Republic of Nigeria and of the Permanent Representative of Canada to the Economic Community of West African States. |
 | 2026-12-09 | 2026-1244 | FA | Other Than Statutory Authority | Appointment of the Ambassador Extraordinary and Plenipotentiary of Canada to the Republic of Azerbaijan, with residence in Ankara. |
 | 2026-12-09 | 2026-1243 | JUS | Other Than Statutory Authority | Appointment of a Judge of the Supreme Court of Nova Scotia, and a Judge ex officio of the Nova Scotia Court of Appeal |
@@ -38,7 +39,6 @@ The database’s disclaimer _extra applies_ to this dataset:
 | 2026-12-09 | 2026-1239 | TC | Transportation Appeal Tribunal of Canada Act | Reappointment of a part-time member of the Transportation Appeal Tribunal of Canada |
 | 2026-12-09 | 2026-1238 | TC | Transportation Appeal Tribunal of Canada Act | Reappointment of a part-time member of the Transportation Appeal Tribunal of Canada |
 | 2026-12-09 | 2026-1237 | TC | Transportation Appeal Tribunal of Canada Act | Appointment of a part-time member of the Transportation Appeal Tribunal of Canada |
-| 2026-12-09 | 2026-1236 | PPC | Canadian Transportation Accident Investigation and Safety Board Act | Reappointment of a part-time member of the Canadian Transportation Accident Investigation and Safety Board |
 <!-- RECENT_ORDERS:END -->
 
 ## Charts
@@ -57,7 +57,7 @@ xychart-beta
     title "Orders in Council by Year"
     x-axis ["90", "91", "92", "93", "94", "95", "96", "97", "98", "99", "00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26"]
     y-axis "Orders" 0 --> 2873
-    line [2873, 2595, 2748, 2223, 2175, 2258, 2086, 2058, 2360, 2287, 1832, 2426, 2240, 2158, 1602, 2341, 1671, 2023, 1958, 2071, 1632, 1726, 1764, 1506, 1496, 1304, 1207, 1743, 1607, 1419, 1124, 1065, 1386, 1276, 1400, 1017, 1092]
+    line [2873, 2595, 2748, 2223, 2175, 2258, 2086, 2058, 2360, 2287, 1832, 2426, 2240, 2158, 1602, 2341, 1671, 2023, 1958, 2071, 1632, 1726, 1764, 1506, 1496, 1304, 1207, 1743, 1607, 1419, 1124, 1065, 1386, 1276, 1400, 1017, 1093]
 ```
 <!-- ORDERS_BY_YEAR:END -->
 
@@ -73,7 +73,7 @@ xychart-beta
     title "Monthly Order Counts by Act (Latest 12 Months)"
     x-axis ["2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
     y-axis "Orders" 0 --> 89
-    line [5, 6, 31, 29, 10, 36, 18, 17, 20, 24, 20, 15]
+    line [5, 6, 31, 29, 10, 36, 18, 17, 20, 24, 20, 16]
     line [17, 6, 13, 2, 4, 6, 0, 0, 6, 9, 4, 2]
     line [7, 9, 1, 11, 16, 3, 0, 1, 0, 0, 7, 5]
     line [3, 10, 6, 6, 2, 4, 0, 0, 0, 18, 0, 3]
